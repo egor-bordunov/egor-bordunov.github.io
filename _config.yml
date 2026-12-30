@@ -1,0 +1,6 @@
+title: "Taiga — ВѢДѦМѪДРЪ"
+description: "Свѧты́й Великомѹ́ченикъ Геѡ́ргїй Побѣдоно́сецъ — Docs, Tutorials & Updates"
+remote_theme: daviddarnes/alembic@main
+
+plugins:
+  - jekyll-remote-theme
